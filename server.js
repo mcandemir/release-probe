@@ -1,6 +1,6 @@
 const http = require('node:http');
 
-const version = 'v1';
+const version = 'v2';
 const port = Number(process.env.PORT ?? 3000);
 
 http.createServer((request, response) => {
